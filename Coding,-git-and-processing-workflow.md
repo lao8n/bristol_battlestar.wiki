@@ -1,4 +1,4 @@
-### General Workflow
+### Daily workflow git setup
 1. Open favourite IDE/text editor (Atom, Visual Studio Code, Processing etc) in `~/processing/libraries/battlestar/` on Macs and `~/sketchbook/libraries/battlestar/` on Linux.
 2. Now also open a terminal in the same folder `/processing/libraries/battlestar/` (VSC has a terminal in the IDE by default and other IDEs can add this if it gets annoying).
 3. Type `git checkout development` in the terminal. This moves you into your local (i.e. on your computer) development branch (it should create this branch locally if it doesn't exist as well)
@@ -6,3 +6,5 @@
 ![print_all_branches](https://github.com/lao8n/battlestar/blob/master/images/print_all_branches.png)
 6. Type `git pull origin development`. This is a short-hand for fetching and merging from the development branch on the remote (i.e. github) to the local origin (in this case also called development). It will either do a merge or confirm development is 'Already up-to-date'
 7. Now we want to move to the new branch we are working on. To do this is the branch hasn't been created before we write `git checkout -b my_branch` or if it already exists locally `git checkout my_branch`. Here you can replace my_branch with whatever you want to call your branch. You should then get a message saying 'Switched to (new) branch my_branch'
+
+### Coding workflow
