@@ -8,4 +8,7 @@
 7. Now we want to move to the new branch we are working on. To do this is the branch hasn't been created before we write `git checkout -b my_branch` or if it already exists locally `git checkout my_branch`. Here you can replace my_branch with whatever you want to call your branch. You should then get a message saying 'Switched to (new) branch my_branch'. You do not to 'pull' any updates from remote here, as each of us should be working independently on their own little branch.
 
 ### Coding workflow
-8. 
+8. If you want to write new java code open a file in `battlestar/src/main/java/processing/swarm_wars_library/` and then one of `engine`, `scene`, `network` or `ui`. In VSC it looks like this, but it should look roughly the same in Atom etc. 
+![file_tree](https://github.com/lao8n/battlestar/blob/master/images/file_paths.png)
+9. If you want to write new processing code (i.e. graphics) open `SwarmWars/SwarmWars.pde` (see above image)
+
