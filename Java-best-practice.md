@@ -1,4 +1,6 @@
-## CREATING AND DESTROYING OBJECTS
+Taken from Effective Java by Joshua Bloch ([more detailed notes](https://github.com/HugoMatilla/Effective-JAVA-Summary))
+
+### CREATING AND DESTROYING OBJECTS
 1. Use STATIC FACTORY METHODS instead of constructors
 2. Use BUILDERS when faced with many constructors
 3. Enforce the singleton property with a private constructor or an enum type
@@ -6,13 +8,13 @@
 5. Avoid creating objects
 6. Eliminate obsolete object references
 7. Avoid finalizers
-## METHODS COMMON TO ALL OBJECTS
+### METHODS COMMON TO ALL OBJECTS
 8. Obey the general contract when overriding equals
 9. Always override hashCode when you override equals
 10. Always override toString
 11. Override clone judiciously
 12. Consider implementing Comparable
-## CLASSES AND INTERFACES
+### CLASSES AND INTERFACES
 13. Minimize the accessibility of classes and members
 14. In public classes, use accessor methods, not public fields
 15. Minimize Mutability
@@ -23,7 +25,7 @@
 20. Prefer class hierarchies to tagged classes
 21. Use function objects to represent strategies
 22. Favor static member classes over nonstatic
-## GENERICS
+### GENERICS
 23. Don't use raw types in new code
 24. Eliminate unchecked warnings
 25. Prefer lists to arrays
@@ -31,7 +33,7 @@
 27. Favor generic Methods
 28. Use bounded wildcards to increase API flexibility
 29. Consider typesafe heterogeneous containers
-## ENUMS AND ANNOTATIONS
+### ENUMS AND ANNOTATIONS
 30. Use enums instead of int constants
 31. Use instance fields instead of ordinals
 32. Use EnumSet instead of bit fields
@@ -48,7 +50,7 @@
 42. Use varargs judiciously
 43. Return empty arrays or collections, not nulls
 44. Write doc comments for all exposed API elements
-## GENERAL PROGRAMMING
+### GENERAL PROGRAMMING
 45. Minimize the scope of local variables.
 46. Prefer for-each loops to traditional for loops.
 47. Know and use libraries
@@ -61,7 +63,7 @@
 54. Use native methods judiciously
 55. Optimize judiciously
 56. Adhere to generally accepted naming conventions
-## EXCEPTIONS
+### EXCEPTIONS
 57. Use exceptions only for exceptional conditions
 58. Use checked exceptions for recoverable conditions and runtime exceptions for programming errors
 59. Avoid unnecessary use of checked exceptions
@@ -71,7 +73,7 @@
 63. Include failure-capture information in detail messages
 64. Strive for failure atomicity
 65. Don't ignore exceptions
-## CONCURRENCY
+### CONCURRENCY
 66. Synchronize access to shared mutable data
 67. Avoid excessive synchronization
 68. Prefer executors and tasks to threads
@@ -80,7 +82,7 @@
 71. Use lazy initialization judiciously
 72. Don't depend on thread scheduler
 73. Avoid thread groups
-## SERIALIZATION
+### SERIALIZATION
 74. Implement Serializable judiciously
 75. Consider using a custom serialized form
 76. Write readObject methods defensively
