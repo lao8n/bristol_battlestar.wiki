@@ -21,4 +21,4 @@
 13. Next we want to add all files that we have changed (including those we deleted) to be staged for commit. Adding is basically selecting all the files that you want to package together to send to the cloud. You can select these files individually but usually you will want to send all the files so just type `git add --all`. If it works nothing happens.
 14. Next type `git commit -m "your message"`. Try to write them in the present tense and make them expressive (>5 words). This step takes the selection of added files and puts them in a package with a message attached to them. It will give you a summary of what happened in your commit.
 ![](https://github.com/lao8n/battlestar/blob/master/images/new_folders.png)
-15. Next type `git push origin your
+15. Next type `git push origin my_branch`. Here we are sending the package we made in the commit stage from origin i.e. the local my_branch to the remote my_branch. Git should then ask you for your username and password and then it should print a message including something like my_branch -> my_branch ![](https://github.com/lao8n/battlestar/blob/master/images/add_commit_push.png)
