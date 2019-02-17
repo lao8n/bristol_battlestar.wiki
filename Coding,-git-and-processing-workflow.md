@@ -13,6 +13,7 @@
 9. If you want to write new processing code (i.e. graphics) open `SwarmWars/SwarmWars.pde` (see above image)
 10. Having made some changes to the code, you will now probably want to see what it looks like in processing. To do this open the terminal (and making sure you are in `~/Documents/processing/libraries/battlestar/` for Macs and `~/sketchbook/libraries/battlestar` for type `gradle build`. It should do some stuff and then say 'BUILD SUCCESSFUL'
 11. Then type `processing-java --force --sketch=$PWD/SwarmWars/ --run` and a processing screen should pop up. For those who are using VSC this [package](https://github.com/TobiahZ/processing-vscode) and vscode files means you can just type Ctrl-Shift-B instead.![](https://github.com/lao8n/battlestar/blob/master/images/gradle_build_and_processing.png)
+12. You may also want to test your files. How do this we still need to decide!!
 
 ### Github updates
-
+12. After writing some code you will probably want to eventually update your remote branch. Think of this as saving your progress on the cloud (i.e. github)
