@@ -15,5 +15,8 @@
 11. Then type `processing-java --force --sketch=$PWD/SwarmWars/ --run` and a processing screen should pop up. For those who are using VSC this [package](https://github.com/TobiahZ/processing-vscode) and vscode files means you can just type Ctrl-Shift-B instead.![](https://github.com/lao8n/battlestar/blob/master/images/gradle_build_and_processing.png)
 12. You may also want to test your files. How do this we still need to decide!!
 
-### Github updates
-12. After writing some code you will probably want to eventually update your remote branch. Think of this as saving your progress on the cloud (i.e. github)
+### Github updates to your remote branch
+12. After writing some code you will probably want to eventually update your remote branch. Think of this as saving your progress on the cloud (i.e. github). First you need to see what changes you have made. Type `git status`. Here you can see it tells me what branch I am on, testing_branch, and that I'm up to date with the remote (i.e. github) version. However, it also says that I have a number of changes not staged for commit (these are listed in red). 
+![](https://github.com/lao8n/battlestar/blob/master/images/git_status.png)
+13. Next we want to add all files that we have changed (including those we deleted) to be staged for commit. Adding is basically selecting all the files that you want to package together to send to the cloud. You can select these files individually but usually you will want to send all the files so just type `git add --all`. If it works nothing happens.
+14. Next type `git commit -m "your message"`. Try to write them in the present tense and make them expressive (>5 words). This step takes the selection of added files and puts them in a package with a message attached to them.
