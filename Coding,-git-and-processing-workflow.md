@@ -1,7 +1,7 @@
 ### Mac workflow
 1. Open favourite IDE/text editor (Atom, Visual Studio Code, Processing etc) in `/processing/libraries/battlestar/`
 2. Now also open a terminal in the same folder `/processing/libraries/battlestar/` (VSC has a terminal in the IDE by default and other IDEs can add this if it gets annoying).
-3. If you want to start a new bit of work (on a new branch), as Tim suggests the easiest thing is probably to go to github https://github.com/lao8n/battlestar and create a new branch. You do this by 1. clicking on development branch (we want all branches to come off development not master) 2. typing your new branch name 3. clicking create new branch
+3. If you want to start a new bit of work (on a new branch), as Tim suggests the easiest thing is probably to go to github https://github.com/lao8n/battlestar and create a new branch. You do this by 1. clicking on development branch (we want all branches to come off development not master) 2. typing your new branch name 3. clicking create new branch where in this case my new branch is called test_setup
 ![create_new_branch](https://github.com/lao8n/battlestar/blob/master/images/create_new_branch_from_development.png)
 
 3. Type `git fetch --all` in the terminal. This step collects all updates from remote repos (basically github), and in particular makes git aware of any new branches that have been created
