@@ -42,7 +42,7 @@ Taken from Effective Java by Joshua Bloch ([more detailed notes](https://github.
 35. Prefer annotations to naming patterns
 36. Consistently use the Override annotation
 37. Use marker interfaces to define types
-## METHODS
+### METHODS
 38. Check parameters for validity
 39. Make defensive copies when needed.
 40. Design method signatures carefully
