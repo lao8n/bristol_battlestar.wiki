@@ -11,7 +11,7 @@
 ### Coding workflow
 7. If you want to write new java code open a file in `battlestar/src/main/java/swarm_wars_logic/` and then one of `engine`, `scene`, `network` or `ui`. In VSC it looks like this, but it should look roughly the same in Atom etc. Obviously, having so many folders feels a bit like overkill, particularly as we don't have much code yet, but this is the standard way of doings and makes it easier for some of the other tools to work.
  
-![file_tree](https://github.com/lao8n/battlestar/blob/master/images/file_paths.png)
+![file_tree](https://github.com/lao8n/battlestar/blob/master/images/file_paths1.png)
 
 8. If you want to write new processing code (i.e. graphics) open `SwarmWars/SwarmWars.pde` (see above image)
 9. Having made some changes to the code, you will now probably want to see what it looks like in processing. To do this open the terminal (and making sure you are in `~/Documents/processing/libraries/battlestar/` for Macs and `~/sketchbook/libraries/battlestar` for type `gradle build`. It should do some stuff and then say 'BUILD SUCCESSFUL'
