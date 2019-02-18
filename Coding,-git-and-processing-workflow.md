@@ -1,4 +1,4 @@
-### Daily workflow git setup
+### Daily workflow git setup*
 1. Open favourite IDE/text editor (Atom, Visual Studio Code, Processing etc) in `~/Documents/processing/libraries/battlestar/` on Macs and `~/sketchbook/libraries/battlestar/` on Linux.
 2. Now also open a terminal in the same folder i.e. the `battlestar` one (VSC has a terminal in the IDE by default and other IDEs can add this if it gets annoying).
 3. Type `git checkout development` in the terminal. This moves you into your local (i.e. on your computer) development branch (it should create this branch locally if it doesn't exist as well)
@@ -19,7 +19,7 @@
 
 11. You may also want to test your files. How do this we still need to decide!!
 
-### Github updates to your remote branch
+### Github updates to your remote branch*
 12. After writing some code you will probably want to eventually update your remote branch. Think of this as saving your progress on the cloud (i.e. github). First you need to see what changes you have made. Type `git status`. Here you can see it tells me what branch I am on, testing_branch, and that I'm up to date with the remote (i.e. github) version. However, it also says that I have a number of changes not staged for commit (these are listed in red). 
 ![](https://github.com/lao8n/battlestar/blob/master/images/git_status.png)
 
@@ -29,10 +29,12 @@
 
 15. Next type `git push origin my_branch`. Here we are sending the package we made in the commit stage from origin i.e. the local my_branch to the remote my_branch. Git should then ask you for your username and password and then it should print a message including something like my_branch -> my_branch.  ![](https://github.com/lao8n/battlestar/blob/master/images/add_commit_push.png)
 
-### Merge your branch with development
+### Merge your branch with development*
 16. Once you have finished your branch e.g. you added a new script, you will want to merge it with the development branch so everyone else in the team can use it as well. The first step is to locally move to the development branch `git checkout development`
 17. Make sure our local development branch is up to date by `git pull origin development`
 18. Then do a merge by `git merge --no-ff my_branch` What we are doing here is locally merging the development and your branch. That way if anything goes wrong, the worst case scenario is only your local branches are ruined, and not the shared branches on github. The --no-ff command prevents fast-forwarding so that we can keep the github history of all the changes that were made in case we need to debug.
 19. Then we can delete the feature branch that you were using by `git branch -d my_branch`. We can check it is deleted by using `git branch --all` again.
 20. Finally, push the changes back to development (where we have already resolved all the merges locally) by `git push origin development`. Note that the development branch does not require any merge requests (i.e. there is no qa) but you still might not be allowed to push if you fail continuous integration tests on travis (right now I haven't written any). Let me know if you cannot push and I will help fix. You should be able to push/pull on your own branches freely, so please make sure you don't actually push/pull to someone else's branch
 21. If you want to start a new piece of work just create a new branch starting at step 6!!
+
+* There are a lot of github terminal steps here, and they can be quite complicated. I recommend using some tools or your IDE to take some of the pain away, but I included the terminal steps as these should work for everyone regardless of your computer or IDE of choice etc. For example, VSC has a really nice git feature, which allows you to do git commands with a few button clicks instead. Tim also some recommendations like visualising the branches etc. that are worth considering.
