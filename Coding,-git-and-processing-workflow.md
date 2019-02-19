@@ -18,6 +18,7 @@
 10. Then type `processing-java --force --sketch=$PWD/SwarmWars/ --run` and a processing screen should pop up. For those who are using VSC this [package](https://github.com/TobiahZ/processing-vscode) and vscode files means you can just type Ctrl-Shift-B instead.![](https://github.com/lao8n/battlestar/blob/master/images/gradle_build_and_processing.png)
 
 11. You may also want to test your files. To do this access the `src/test/java/swarm_wars_logic` folder and replicate the tests that already exist. To run the tests you can either select a specific test (if you are in an IDE like VSC by clicking 'Run test' just above the test code), or by typing `gradle clean test`. The tests will also automatically run everytime you type `gradle build`.
+![](https://github.com/lao8n/battlestar/blob/master/images/tests.png)
 
 ### Github updates to your remote branch*
 12. After writing some code you will probably want to eventually update your remote branch. Think of this as saving your progress on the cloud (i.e. github). First you need to see what changes you have made. Type `git status`. Here you can see it tells me what branch I am on, testing_branch, and that I'm up to date with the remote (i.e. github) version. However, it also says that I have a number of changes not staged for commit (these are listed in red). 
