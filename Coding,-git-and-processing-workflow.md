@@ -30,7 +30,7 @@
 
 15. Next type `git push origin my_branch`. Here we are sending the package we made in the commit stage from origin i.e. the local my_branch to the remote my_branch. Git should then ask you for your username and password and then it should print a message including something like my_branch -> my_branch.  ![](https://github.com/lao8n/battlestar/blob/master/images/add_commit_push.png)
 
-### Merge your branch with development*
+### Merge your branch with development
 16. Once you have finished your branch e.g. you added a new script, you will want to merge it with the development branch so everyone else in the team can use it as well. The first step is to locally move to the development branch `git checkout development`
 17. Make sure our local development branch is up to date by `git pull origin development`
 18. Then do a merge by `git merge --no-ff my_branch` What we are doing here is locally merging the development and your branch. That way if anything goes wrong, the worst case scenario is only your local branches are ruined, and not the shared branches on github. The --no-ff command prevents fast-forwarding so that we can keep the github history of all the changes that were made in case we need to debug. You will need to write a merge message which you can do by writing some text on the non # lines. Then when you are finished press the Esc button (once!) and then type `:wq` + Enter and it should return you to the terminal.
