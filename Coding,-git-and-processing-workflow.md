@@ -31,12 +31,13 @@
 15. Next type `git push origin my_branch`. Here we are sending the package we made in the commit stage from origin i.e. the local my_branch to the remote my_branch. Git should then ask you for your username and password and then it should print a message including something like my_branch -> my_branch.  ![](https://github.com/lao8n/battlestar/blob/master/images/add_commit_push.png)
 
 ### Merge your branch with development
-16. Once you have finished your branch e.g. you added a new script, you will want to merge it with the development branch so everyone else in the team can use it as well. We do this by creating a pull request [https://github.com/lao8n/battlestar/pulls](https://github.com/lao8n/battlestar/pulls) by clicing on the green button 'New pull request'
-17. Then select the base branch to be development and the compare to be your_branch 
+16. Once you have finished your branch e.g. you added a new script, you will want to merge it with the development branch so everyone else in the team can use it as well. We do this by creating a pull request [https://github.com/lao8n/battlestar/pulls](https://github.com/lao8n/battlestar/pulls) by clicing on the green button `New pull request`
+17. Then select the base branch to be development and the compare to be your_branch. Sometimes (if you are lucky) it will allow you to automatically merge as with here. Sometimes you may need to deal with merge conflicts.
 ![](https://github.com/lao8n/battlestar/blob/master/images/pull_request.png)
-
-
-
-
+18. If it lets you, click `create pull request`
+19. Write a comment, in the box explaining what the pull request involves and what features from your branch are being added. A sentence or two is fine. Then click `Create pull request`
+20. There will then be a number of CI checks. I know we had problems with travis in the terminal, but hopefully we won't have any in the website. (Add an issue if you do!! https://github.com/lao8n/battlestar/issues) This might take a minute or two, but they should pass with no problem - assuming your code is fine!! You may need to click `Update branch` first. ![](https://github.com/lao8n/battlestar/blob/master/images/pull_request_checks.png)
+21. Once the tests pass click `Merge pull request` and then `Confirm merge`. If it works you should get a message like Pull request successfully merged and closed. The trade-off here is betweeen requiring manual checks, which especially if everyone is coding at the same time could slow us down vs having some protection for the development branch. Happy to consider alternatives, but hopefully pull requests will cause less problems.
+22. If you are finished with your branch you can now type `git checkout development`, `git pull origin development`, and finally `git branch -d my_branch`. If you want to type more code go to step 6. Ideally, here you want to get in the habit of creating new branches everytime you want to start a new task and then merging them in when you have finished, as opposed to creating a branch and merging with development everytime you make some progress - the former process is more transparent and more atomic (to use a database term).
 
 \* There are a lot of github terminal steps here, and they can be quite complicated. I recommend using some tools or your IDE to take some of the pain away, but I included the terminal steps as these should work for everyone regardless of your computer or IDE of choice etc. For example, VSC has a really nice git feature, which allows you to do git commands with a few button clicks instead. Tim also some recommendations like visualising the branches etc. that are worth considering.
