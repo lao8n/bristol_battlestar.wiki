@@ -32,7 +32,7 @@
 
 ### Merge your branch with development
 16. Once you have finished your branch e.g. you added a new script, you will want to merge it with the development branch so everyone else in the team can use it as well. We do this by creating a pull request [https://github.com/lao8n/battlestar/pulls](https://github.com/lao8n/battlestar/pulls) by clicing on the green button `New pull request`
-17. Then select the base branch to be development and the compare to be your_branch. Sometimes (if you are lucky) it will allow you to automatically merge as with here. Sometimes you may need to deal with merge conflicts.
+17. Then select the base branch to be development and the compare to be your_branch. Sometimes (if you are lucky) it will allow you to automatically merge as with here. Sometimes you may need to deal with merge conflicts - if so raise an issue on github.
 ![](https://github.com/lao8n/battlestar/blob/master/images/pull_request.png)
 18. If it lets you, click `create pull request`
 19. Write a comment, in the box explaining what the pull request involves and what features from your branch are being added. A sentence or two is fine. Then click `Create pull request`
