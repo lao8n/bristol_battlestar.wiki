@@ -32,7 +32,8 @@
 
 ### Merge your branch with development
 16. Once you have finished your branch e.g. you added a new script, you will want to merge it with the development branch so everyone else in the team can use it as well. We do this by creating a pull request [https://github.com/lao8n/battlestar/pulls](https://github.com/lao8n/battlestar/pulls) by clicing on the green button 'New pull request'
-17. Then select the base branch to be development and the compare to be your branch
+17. Then select the base branch to be development and the compare to be your_branch 
+![](https://github.com/lao8n/battlestar/blob/master/images/pull_request.png)
 
 
 
