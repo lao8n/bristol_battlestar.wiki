@@ -15,8 +15,8 @@
 5. Test the symbolic link by typing `cd ~/Documents'. Then type `processing-java` in the terminal and see if you get the same print out of example instructions as in step 3.
 6. Now we need to download gradle. Open a terminal and type `wget https://services.gradle.org/distributions/gradle-5.2.1-bin.zip -P /tmp`. Then type `sudo unzip -d /opt/gradle /tmp/gradle-*.zip`. Finally verify that the installation worked by typing `ls /opt/gradle/gradle-5.2.1` and you should see some files. 
 7. Then we need to set up environment variables. Type `sudo atom /etc/profile.d/gradle.sh`. And copy paste the following anywhere in the file 
-`export GRADLE_HOME=/opt/gradle/gradle-5.2.1
- export PATH=${GRADLE_HOME}/bin:${PATH}`
+`export GRADLE_HOME=/opt/gradle/gradle-5.2.1`
+ `export PATH=${GRADLE_HOME}/bin:${PATH}`
 8. Make the file executable by typing `sudo chmod +x /etc/profile.d/gradle.sh`
 9. And load the environment variables by typing `source /etc/profile.d/gradle.sh`
 10. Check gradle installation worked by typing `gradle --version` and you should see a statement including 'Gradle 5.2.1'
