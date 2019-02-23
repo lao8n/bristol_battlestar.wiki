@@ -15,6 +15,9 @@ Create a base class that represents a triggerable game command. Then can pipelin
 ## Key points
 * Command is abstracted from the request/receiver class. I.e. we can write actions independently from who does the action
 * Instead commands are like a stream of objects that are passed from invoker to request/receiver class
+## Potential relevance to our game
+* Rather than inheriting from GameObject class, perhaps use interfaces for types of actions abstracting the actor from the action? This wouldn't be interfaces of game object but interfaces for actual methods.
+* Taking user input away from graphics (and processing) and putting it into game logic
 
 ## Code example
 ```
