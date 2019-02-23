@@ -1,12 +1,19 @@
-### 
+###
 Warning code examples may be wrong! I wrote them myself based upon C++ code in Nystrom's book.
 
 # Pattern = Command
-*Summary = The command pattern makes a method call a thing
-* Reference = Nystrom Game Programming Patterns p21
-* Example = Making console buttons configurable
-* Approach = create a base class that represents a triggerable game command:
-* Key points = command is abstracted from the request/receiver class. I.e. we can write methods
+## Summary
+The command pattern makes a method call a thing
+## Reference 
+Nystrom Game Programming Patterns p21
+## Example 
+Making console buttons configurable
+## Approach
+create a base class that represents a triggerable game command:
+## Key points
+* command is abstracted from the request/receiver class. I.e. we can write actions independently from who does the action
+
+## Code example
 ```
 // Command interface
 public interface Command {
