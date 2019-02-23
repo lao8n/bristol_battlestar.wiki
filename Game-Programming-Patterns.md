@@ -11,7 +11,8 @@ Making console buttons configurable
 ## Approach
 create a base class that represents a triggerable game command:
 ## Key points
-* command is abstracted from the request/receiver class. I.e. we can write actions independently from who does the action
+* Command is abstracted from the request/receiver class. I.e. we can write actions independently from who does the action
+* Instead commands are like a stream of objects that are passed from invoker to request/receiver class
 
 ## Code example
 ```
