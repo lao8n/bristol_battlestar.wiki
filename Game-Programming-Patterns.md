@@ -3,7 +3,8 @@
 * Reference = Nystrom Game Programming Patterns p21
 * Example = Making console buttons configurable
 * Approach = create a base class that represents a triggerable game command:
-```interface Command {
+```
+interface Command {
    Command() {}
    void execute() = 0;
 }
