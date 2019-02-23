@@ -6,10 +6,10 @@ Warning code examples may be wrong! I wrote them myself based upon C++ code in N
 The command pattern makes a method call a thing
 ## Reference 
 Nystrom Game Programming Patterns p21
-## Example 
-Making console buttons configurable
-Creating streams for multiplayer games
-Undo and redo functionality
+## Examples
+* Making console buttons configurable
+* Creating streams of actions for multiplayer games
+* Undo and redo functionality
 ## Approach
 Create a base class that represents a triggerable game command. Then can pipeline from client -> invoker -> specific command (of generic interface command) -> receiver 
 ## Key points
