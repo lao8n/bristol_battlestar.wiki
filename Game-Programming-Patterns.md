@@ -5,7 +5,12 @@
 * Approach = create a base class that represents a triggerable game command:
 ```
 interface Command {
-   public void Command()
    public void execute() = 0;
+}
+class JumpCommand implements Command {
+   public void execute() { jump(); }
+}
+class FireCommand implements Command {
+  public void execute() { fireGun(); }
 }
 ```
