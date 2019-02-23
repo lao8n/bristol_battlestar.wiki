@@ -7,25 +7,74 @@ Warning code examples may be wrong! I wrote them myself based upon C++ code in N
 * Example = Making console buttons configurable
 * Approach = create a base class that represents a triggerable game command:
 ```
-// Create interface for executing a game command
-@FunctionalInterface
-interface Command {
-   public void execute() = 0;
-}
-// Write examples of implementing game command
-class JumpCommand implements Command {
-   @Override
-   public void execute() { jump(); }
-}
-class FireCommand implements Command {
-   @Override
-   public void execute() { fireGun(); }
+// Command interface
+public interface Command {
+   public void execute();
 }
 
-// Call method
-public class ExecuteCommands {
-   public void executeCommand(Command command){
-      command.execute();
+// Request/receiver class
+public class Ship {
+   public void jump() {
+       // affect ship attribute
+   }
+   public void fireGun(){
+      // affect ship attribute
    }
 }
+
+// Concrete classes implementing Command interface
+class JumpCommand implements Command {
+   private Ship = ship
+   
+   // Constructor
+   public JumpCommand(Ship ship){
+      this.ship = ship;
+   }
+
+   public void execute() { 
+      ship.jump(); 
+   }
+}
+class FireCommand implements Command {
+   private Ship ship;
+   
+   // Constructor
+   public FireCommand(Ship ship){
+      this.ship = ship;
+   }
+
+   public void execute() { 
+      ship.fireGun(); 
+   }
+}
+
+// Invoker class method
+public class UseController {
+   private Command command;
+   
+   // constructor
+   public void setCommand(Command command){
+      this.command = command;
+   }
+   public void pressButton(){
+       command.execute();
+   }
+}
+
+// Client class
+public class InputHandler{
+   UseController controller = new UseController();
+   Ship ship = new Ship();
+   Command ship_jump = new JumpCommand(ship);
+   Command ship_fire_gun = new FireCommand(ship);
+
+   // jump ship
+   controller.setCommand(ship_jump);
+   controller.pressButton();
+
+   // fire gun
+   controller.setCommand(ship_fire_gun);
+   controller.pressButton();
+}
+
 ```
