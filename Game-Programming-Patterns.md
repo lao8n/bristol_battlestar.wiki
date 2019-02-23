@@ -11,7 +11,8 @@ Nystrom Game Programming Patterns p21
 * Creating streams of actions for multiplayer games
 * Undo and redo functionality
 ## Approach
-Create a base class that represents a triggerable game command. Then can pipeline from client -> invoker -> specific command (of generic interface command) -> receiver 
+* Creates a generic command that can be passed around game objects from client to receiver.
+* Client --> invoker --> generic command (with specific instance) --> receiver
 ## Key points
 * Command is abstracted from the request/receiver class. I.e. we can write actions independently from who does the action
 * Instead commands are like a stream of objects that are passed from invoker to request/receiver class
