@@ -103,10 +103,9 @@ Nystrom Game Programming Patterns p33
 ## Approach
 * Split object into the shared state, and the specific instances. 
 ## Key points
-* Can optimise GPU by using instance rendering - how do this in Java without using OpenGL?
+* Can optimise GPU by using instance rendering - how do this in Java without using OpenGL? Otherwise might not be relevant.
+* Flyweight is purely about efficiency, TypeObject is a similar approach but the goal is minimising the number of classes/writing DRY-er code.
 ## Potential relevance to our game
 * Make swarms use this pattern.
 
-## Code
-```
-```
+
