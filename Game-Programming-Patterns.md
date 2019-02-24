@@ -99,7 +99,7 @@ Use sharing to support large numbers of fine-grained objects efficiently
 ## Reference 
 Nystrom Game Programming Patterns p33
 ## Examples
-* Basically equivalent to Unity prefabs.
+* Share mesh, bark and leaves of trees in a forest, but have individual instances of coordinates and colour
 ## Approach
 * Split object into the shared state, and the specific instances. 
 ## Key points
