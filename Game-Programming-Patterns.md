@@ -108,4 +108,19 @@ Nystrom Game Programming Patterns p33
 ## Potential relevance to our game
 * Make swarms use this pattern.
 
-
+# Pattern = Observer
+## Summary
+Define a one-to-many dependency between objects so that when one object changes state, all its dependents are notified and updated automatically.
+## Reference 
+Nystrom Game Programming Patterns p43
+## Examples
+*
+## Approach
+*
+## Key points
+*
+## Potential relevance to our game
+*
+## Code example
+```
+```
