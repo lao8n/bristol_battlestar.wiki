@@ -103,7 +103,7 @@ Nystrom Game Programming Patterns p33
 ## Approach
 * Split object into the shared prefabs, and the specific instances. 
 ## Key points
-*
+* Can optimise GPU by using instance rendering - how do this in Java without using OpenGL?
 ## Potential relevance to our game
 
 ## Code
