@@ -3,7 +3,7 @@ Warning code examples may be wrong! I wrote them myself based upon C++ code in N
 
 # Pattern = Command
 ## Summary
-The command pattern makes a method call a thing
+The command pattern makes a method call a generic thing
 ## Reference 
 Nystrom Game Programming Patterns p21
 ## Examples
@@ -92,4 +92,20 @@ public class InputHandler{
    controller.pressButton();
 }
 
+```
+# Pattern = Flyweight
+## Summary
+Use sharing to support large numbers of fine-grained objects efficiently
+## Reference 
+Nystrom Game Programming Patterns p33
+## Examples
+* 
+## Approach
+* 
+## Key points
+*
+## Potential relevance to our game
+
+## Code
+```
 ```
