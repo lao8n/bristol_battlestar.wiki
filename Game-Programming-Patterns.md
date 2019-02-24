@@ -99,9 +99,9 @@ Use sharing to support large numbers of fine-grained objects efficiently
 ## Reference 
 Nystrom Game Programming Patterns p33
 ## Examples
-* 
+* Basically equivalent to Unity prefabs.
 ## Approach
-* 
+* Split object into the shared prefabs, and the specific instances. 
 ## Key points
 *
 ## Potential relevance to our game
