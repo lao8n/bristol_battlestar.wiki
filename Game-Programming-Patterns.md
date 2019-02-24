@@ -105,6 +105,7 @@ Nystrom Game Programming Patterns p33
 ## Key points
 * Can optimise GPU by using instance rendering - how do this in Java without using OpenGL?
 ## Potential relevance to our game
+* Make swarms use this pattern.
 
 ## Code
 ```
