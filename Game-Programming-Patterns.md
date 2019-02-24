@@ -101,7 +101,7 @@ Nystrom Game Programming Patterns p33
 ## Examples
 * Basically equivalent to Unity prefabs.
 ## Approach
-* Split object into the shared prefabs, and the specific instances. 
+* Split object into the shared state, and the specific instances. 
 ## Key points
 * Can optimise GPU by using instance rendering - how do this in Java without using OpenGL?
 ## Potential relevance to our game
