@@ -130,9 +130,11 @@ Nystrom Game Programming Patterns p43
 ## Summary
 Problem of related code, across graphics, sound, logic etc where it all gets dumped into a character's class. Instead, have a wrapper class with instances of graphics, sound and logic classes. 
 ## Reference
-
+Nystrom - Game Programming Patterns p213
 ## Examples
 ## Approach
+* Divide up game character class along domain boundaries e.g. I/O, Physics, Graphics, Sound etc.
+*
 ## Key points
 
 ## Potential relevance to our game
