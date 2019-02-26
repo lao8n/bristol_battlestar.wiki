@@ -140,8 +140,10 @@ Nystrom - Game Programming Patterns p213
 * Then use plug-and-play objects as components, with a container of components or entity class to tie them all together. 
 ## Key points
 * Potential disadvantage is that with performance-critical inner loops it may be slower because any reference is indirect. Data locality pattern may be able to help mitigate this.
+* Update method is called once per game loop.
 
 ## Potential relevance to our game
+* Good way to separate methods e.g. I/O, physics, graphics etc. from each other.
 ## Code example
 ```
 // Container class
