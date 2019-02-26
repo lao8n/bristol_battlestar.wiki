@@ -132,10 +132,14 @@ Problem of related code, across graphics, sound, logic etc where it all gets dum
 ## Reference
 Nystrom - Game Programming Patterns p213
 ## Examples
+* You have a class that touches multiple domains which you want to keep decoupled from each other.
+* A class is getting massive/hard to work with. 
+* You want to define a variety of objects that share different capabilities, but using inheritance doesn't let you pick the parts you want to reuse precisely enough.
 ## Approach
 * Divide up game character class along domain boundaries e.g. I/O, Physics, Graphics, Sound etc.
-*
+* Then use plug-and-play objects as components, with a container of components or entity class to tie them all together. 
 ## Key points
+* Potential disadvantage is that with performance-critical inner loops it may be slower because any reference is indirect. Data locality pattern may be able to help mitigate this.
 
 ## Potential relevance to our game
 ## Code example
