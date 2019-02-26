@@ -144,4 +144,18 @@ Nystrom - Game Programming Patterns p213
 ## Potential relevance to our game
 ## Code example
 ```
+// Container class
+public class Bjorn {
+   private int velocity;
+   private int x, y;
+   private inputClass = new inputClass();
+   private physicsClass = new physicsClass();
+   private graphicsClass = new graphicsClass();
+ 
+   public void update(this, World world, Graphics graphics) {
+      inputClass.update(this);
+      physicsClass.update(this, world);
+      graphicsClass.update(this, graphics);
+   }
+}
 ```
