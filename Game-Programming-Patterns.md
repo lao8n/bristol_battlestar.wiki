@@ -141,6 +141,7 @@ Nystrom - Game Programming Patterns p213
 ## Key points
 * Potential disadvantage is that with performance-critical inner loops it may be slower because any reference is indirect. Data locality pattern may be able to help mitigate this.
 * Update method is called once per game loop.
+* Ideally want to hide component behind an interface, to abstract away the implementation.
 
 ## Potential relevance to our game
 * Good way to separate methods e.g. I/O, physics, graphics etc. from each other.
