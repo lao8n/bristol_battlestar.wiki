@@ -124,3 +124,18 @@ Nystrom Game Programming Patterns p43
 ## Code example
 ```
 ```
+
+# Pattern = Component
+
+## Summary
+Problem of related code, across graphics, sound, logic etc where it all gets dumped into a character's class. Instead, have a wrapper class with instances of graphics, sound and logic classes. 
+## Reference
+
+## Examples
+## Approach
+## Key points
+
+## Potential relevance to our game
+## Code example
+```
+```
